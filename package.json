@@ -15,9 +15,9 @@
     },
     "dependencies": {
         "@astrojs/svelte": "^9.1.7",
-        "astro": "^7.5.2",
-        "sass": "^2.1.0",
-        "svelte": "^5.61.1"
+        "astro": "^7.5.3",
+        "sass": "^2.3.0",
+        "svelte": "^5.63.0"
     },
     "devDependencies": {
         "@astrojs/sitemap": "^3.7.8",
